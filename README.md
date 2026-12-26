@@ -15,6 +15,11 @@ I'm a Mobile Staff Engineer at XP Inc. in São Paulo, Brazil, with 15 years of e
 - **Engineering manager, Flutter tech lead, and Android and iOS developer** at Hospital Israelita Albert Einstein
 - **Android developer** at Guiabolso, a personal finance app later acquired by PicPay
 
+### Open source
+
+**[mobile_ads_engine](https://github.com/gitcarlosandrade/mobile_ads_engine)** · Flutter, Dart · MIT<br>
+AdMob for Flutter, with consent, retries and ad expiry. On slow Android devices, an ad can open after the SDK has reported a failure. The package handles that case, so the user still gets the reward.
+
 ### Personal projects
 
 **PicoOrb** · Flutter, Flame, Supabase · coming soon to iOS and Android<br>
