@@ -1,22 +1,31 @@
-### Hi there 👋
+## I build Android, iOS and Flutter apps, and I have led the teams that ship them.
 
-- :brazil: Brazilian
-- :malta: Living in Malta
-- :rocket: I’m currently working on projects using Flutter in a high-level team
-- 👯 I’m looking to collaborate on projects that have social impact
+I'm a Mobile Staff Engineer at XP Inc. in São Paulo, Brazil, with 15 years of experience. Before that, I worked as a native Android and iOS developer, a Flutter tech lead and an engineering manager.
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gitcarlosandrade&theme=radical)
+[LinkedIn](https://www.linkedin.com/in/carloseandrade/)
 
+### Experience
 
-[![Linkedin](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carloseandrade/)
+- **Mobile Staff Engineer** at XP Inc., a Brazilian investment company (current)
+- **Senior Flutter engineer** at Ticket
+- **Senior Flutter engineer** at Gandaya
+- **Senior Flutter engineer** at Leet, in Malta
+- **Senior Flutter engineer** at Axenya
+- **Engineering manager** at Neon, a digital bank
+- **Engineering manager, Flutter tech lead, and Android and iOS developer** at Hospital Israelita Albert Einstein
+- **Android developer** at Guiabolso, a personal finance app later acquired by PicPay
 
+### Personal projects
 
-<!--![Top Linguagens](https://carlos-stats.vercel.app/api/top-langs/?username=gitcarlosandrade&theme=vision-friendly-dark&&layout=compact)
+**PicoOrb** · Flutter, Flame, Supabase · coming soon to iOS and Android<br>
+An arcade game of one-on-one boss duels. The difficulty adapts to each player. Those rules are plain Dart, with no dependency on the game engine, so a test can play 500 full duels without opening a screen. The server rejects scores that could not have happened in the time played.
 
-![WakaTime stats](https://github-readme-stats.vercel.app/api/wakatime?username=carlosandrade)
+**Paciência das Lanternas** · Flutter, Flame · in development<br>
+A card puzzle with 60 levels. A solver finds a winning solution for every level, and a simulated casual player measures how hard each one is.
 
-[Carlos's GitHub stats](https://carlos-stats.vercel.app/api?username=gitcarlosandrade&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage) 
+**[Biblioteca de Desenvolvimento Infantil](https://sitelessa.vercel.app)** · Next.js, TypeScript, PostgreSQL · live, in Portuguese<br>
+Activities, books and films for children aged 3 to 14, created with the curator who runs it. I built all of it, from the public site to the admin panel with two-factor login.
 
+### How I work
 
-<!-- ![Carlos Andrade Status](https://github-readme-stats.vercel.app/api?username=gitcarlosandrade&theme=vision-friendly-dark&show_icons=true) -->
-
+I write the specification and record the main decisions before the code. I use AI coding agents inside that process, and I test and review what they produce.
