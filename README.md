@@ -16,16 +16,6 @@ I'm a Mobile Staff Engineer at XP Inc. in São Paulo, Brazil, with 15 years of e
 
 PicoOrb is coming soon to iOS and Android, and Lantern Solitaire is in development. Biblioteca Infantil is live, in Portuguese. I built all of it with Next.js, TypeScript and PostgreSQL, and a teacher chooses the content.
 
-### What my tests do
-
-Each mark is one duel, one level or one test.
-
-<p>
-<a href="https://github.com/gitcarlosandrade/gitcarlosandrade/blob/main/projects/picoorb.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gitcarlosandrade/gitcarlosandrade/main/profile/duels-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gitcarlosandrade/gitcarlosandrade/main/profile/duels-light.svg"><img src="https://raw.githubusercontent.com/gitcarlosandrade/gitcarlosandrade/main/profile/duels-light.svg" width="264" alt="500 full duels played by one test, without opening a screen. PicoOrb."></picture></a>
-<a href="https://github.com/gitcarlosandrade/gitcarlosandrade/blob/main/projects/lantern-solitaire.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gitcarlosandrade/gitcarlosandrade/main/profile/levels-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gitcarlosandrade/gitcarlosandrade/main/profile/levels-light.svg"><img src="https://raw.githubusercontent.com/gitcarlosandrade/gitcarlosandrade/main/profile/levels-light.svg" width="264" alt="120 of 120 levels ship with a solution that the tests replay to the end. Lantern Solitaire."></picture></a>
-<a href="https://github.com/gitcarlosandrade/mobile_ads_engine/actions"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gitcarlosandrade/gitcarlosandrade/main/profile/tests-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gitcarlosandrade/gitcarlosandrade/main/profile/tests-light.svg"><img src="https://raw.githubusercontent.com/gitcarlosandrade/gitcarlosandrade/main/profile/tests-light.svg" width="264" alt="37 tests run on every change to my open source ads package."></picture></a>
-</p>
-
 ### Open source
 
 <p>
